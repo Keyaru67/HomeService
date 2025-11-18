@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Home Service</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- TOP NAVBAR -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <img src="https://png.pngtree.com/png-vector/20230511/ourmid/pngtree-home-service-logo-vector-png-image_7095332.png" class="logo"/>
+        <span class="brand-title">Home Service</span>
+      </div>
+
+      <nav class="nav">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="team.html" class="nav-link">Our Team</a>
+
+        <button id="mobileToggle" class="mobile-toggle">
+          <i class="fa fa-bars"></i>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-inner container">
+      <div class="hero-left">
+        <h1 class="hero-title">HOME SERVICE</h1>
+        <p class="hero-sub">Find Local Home Service Experts Near You</p>
+      </div>
+      <div class="hero-art">
+        <img src="https://thearchitecturedesigns.com/wp-content/uploads/2020/07/Home-Services-1.jpg" alt="">
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES (EMPTY — JS WILL GENERATE) -->
+  <section id="services" class="services container">
+    <div id="serviceContainer" class="service-cards"></div>
+  </section>
+
+  <!-- CONFIG JSON INSIDE HTML -->
+  <script id="siteConfig" type="application/json">
+  {
+    "companyName": "Home Service",
+    "contactEmail": "princeangelo250@gmail.com",
+    "location": {
+      "lat": 8.36783,
+      "lng": 124.862122
+    }
+  }
+  </script>
+
+  <!-- LOCATION MAP -->
+  <section id="location" class="location container">
+    <h2>Our Location</h2>
+    <div id="map" style="height:400px; width:100%; border-radius:12px;"></div>
+  </section>
+
+  <!-- BOOKING MODAL -->
+  <div id="modal" class="modal" aria-hidden="true">
+    <div class="modal-panel">
+      <button id="modalClose" class="modal-close"><i class="fa fa-times"></i></button>
+      <h3>Request Service</h3>
+
+      <form id="requestForm" class="form">
+        <label>Full Name</label>
+        <input id="fullname" type="text" required />
+
+        <label>Email</label>
+        <input id="email" type="email" required />
+
+        <label>Service</label>
+        <input id="serviceChoice" type="text" readonly />
+
+        <label>Price</label>
+        <input id="price" type="text" readonly />
+
+        <label>Preferred Date</label>
+        <input id="datePref" type="date" />
+
+        <label>Address</label>
+        <input id="address" type="text" required />
+
+        <label>Details</label>
+        <textarea id="details" rows="3"></textarea>
+
+        <div class="modal-actions">
+          <button type="submit" class="btn-primary">Send Request</button>
+          <button type="button" id="cancelBtn" class="btn-link">Cancel</button>
+        </div>
+
+        <div id="formMsg" class="form-msg"></div>
+      </form>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> Home Service</span>
+      <span>Contact: <a id="footerEmail"></a></span>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

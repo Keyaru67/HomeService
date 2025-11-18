@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Carpentry",
+    "price": 500,
+    "image": "https://ohwoodworks.com/wp-content/uploads/2023/08/Carpentry-and-Joinery-in-Dubai-1.jpg"
+  },
+  {
+    "name": "Cleaning",
+    "price": 300,
+    "image": "https://coastcarpentryconstruction.com/wp-content/uploads/2024/09/cleaning-schedule.jpg"
+  },
+  {
+    "name": "Electrical",
+    "price": 400,
+    "image": "https://tse1.explicit.bing.net/th/id/OIP.UNZl-mGr2791bobh1RsmhgHaCe?rs=1&pid=ImgDetMain&o=7&rm=3"
+  },
+  {
+    "name": "Plumbing",
+    "price": 350,
+    "image": "https://starsunfolded.info/wp-content/uploads/2024/03/Johnny-Sins.webp"
+  }
+]
